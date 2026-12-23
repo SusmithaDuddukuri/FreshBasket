@@ -71,6 +71,11 @@ async function start() {
   if (['index', 'shop', 'cart', 'product', 'checkout', 'finder'].includes(page)) await renderCatalogue();
 }
 
+document.querySelectorAll('[data-role]').forEach((button) => {
+  const data = { email: `${button.dataset.role}@freshbasket.in`, password: 'Fresh@123' };
+  button.onclick = () => authenticate('login', data).catch((error) => toast(error.message));
+});
+
 document.querySelectorAll('.reveal').forEach((box) => {
   box.onchange = () => {
     box.form.elements.password.type = box.checked ? 'text' : 'password';
