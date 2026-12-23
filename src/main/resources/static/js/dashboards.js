@@ -38,7 +38,8 @@ async function account(user) {
       tracker(o.status),
     ),
   );
-  $('#board').replaceChildren(...cards);
+  const shop = el('a', { href: 'shop.html', className: 'btn' }, 'Start shopping');
+  $('#board').replaceChildren(...(cards.length ? cards : [el('p', {}, 'No orders yet.'), shop]));
 }
 
 async function seller() {
