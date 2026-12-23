@@ -1,0 +1,324 @@
+1,Local Tomato,v,40,🍅,Vijayawada
+2,Local Potato,v,30,🥔,Kurnool
+3,Local Onion,v,35,🧅,Chittoor
+4,Local Carrot,v,50,🥕,Nellore
+5,Local Brinjal,v,45,🍆,Eluru
+6,Local Cucumber,v,35,🥒,Guntur
+7,Local Capsicum,v,80,🫑,Vijayawada
+8,Local Chilli,v,70,🌶,Kurnool
+9,Local Corn,v,30,🌽,Chittoor
+10,Local Broccoli,v,120,🥦,Nellore
+11,Local Garlic,v,180,🧄,Eluru
+12,Local Pumpkin,v,30,🎃,Guntur
+13,Local Peas,v,90,🫛,Vijayawada
+14,Local Ginger,v,110,🫚,Kurnool
+15,Local Cabbage,v,30,🥬,Chittoor
+16,Local Cauliflower,v,45,🥦,Nellore
+17,Local Beetroot,v,50,🫜,Eluru
+18,Local Radish,v,35,🥕,Guntur
+19,Local Okra,v,55,🫛,Vijayawada
+20,Local Beans,v,70,🫘,Kurnool
+21,Local Sweet Potato,v,60,🍠,Chittoor
+22,Local Mushroom,v,200,🍄,Nellore
+23,Local Banana,f,50,🍌,Eluru
+24,Local Apple,f,160,🍎,Guntur
+25,Local Mango,f,120,🥭,Vijayawada
+26,Local Orange,f,90,🍊,Kurnool
+27,Local Grapes,f,100,🍇,Chittoor
+28,Local Watermelon,f,25,🍉,Nellore
+29,Local Pineapple,f,60,🍍,Eluru
+30,Local Strawberry,f,300,🍓,Guntur
+31,Local Pear,f,140,🍐,Vijayawada
+32,Local Peach,f,200,🍑,Kurnool
+33,Local Cherry,f,400,🍒,Chittoor
+34,Local Kiwi,f,250,🥝,Nellore
+35,Local Coconut,f,45,🥥,Eluru
+36,Local Lemon,f,80,🍋,Guntur
+37,Local Muskmelon,f,40,🍈,Vijayawada
+38,Local Guava,f,70,🍐,Kurnool
+39,Local Papaya,f,45,🥭,Chittoor
+40,Local Pomegranate,f,180,🍎,Nellore
+41,Local Spinach,l,40,🥬,Eluru
+42,Local Coriander,l,60,🌿,Guntur
+43,Local Mint,l,50,🌿,Vijayawada
+44,Local Curry Leaves,l,80,🍃,Kurnool
+45,Local Amaranth,l,30,🥬,Chittoor
+46,Local Fenugreek,l,45,🌿,Nellore
+47,Local Gongura,l,35,🍃,Eluru
+48,Local Lettuce,l,120,🥬,Guntur
+49,Local Turmeric,h,90,🫚,Vijayawada
+50,Local Basil,h,150,🌿,Kurnool
+51,Local Lemongrass,h,100,🌾,Chittoor
+52,Local Green Gram Sprouts,h,80,🌱,Nellore
+53,Local Spring Onion,h,60,🧅,Eluru
+54,Local Parsley,h,160,🌿,Guntur
+55,Organic Tomato,v,54,🍅,Vijayawada
+56,Organic Potato,v,40,🥔,Kurnool
+57,Organic Onion,v,47,🧅,Chittoor
+58,Organic Carrot,v,68,🥕,Nellore
+59,Organic Brinjal,v,61,🍆,Eluru
+60,Organic Cucumber,v,47,🥒,Guntur
+61,Organic Capsicum,v,108,🫑,Vijayawada
+62,Organic Chilli,v,94,🌶,Kurnool
+63,Organic Corn,v,40,🌽,Chittoor
+64,Organic Broccoli,v,162,🥦,Nellore
+65,Organic Garlic,v,243,🧄,Eluru
+66,Organic Pumpkin,v,40,🎃,Guntur
+67,Organic Peas,v,122,🫛,Vijayawada
+68,Organic Ginger,v,148,🫚,Kurnool
+69,Organic Cabbage,v,40,🥬,Chittoor
+70,Organic Cauliflower,v,61,🥦,Nellore
+71,Organic Beetroot,v,68,🫜,Eluru
+72,Organic Radish,v,47,🥕,Guntur
+73,Organic Okra,v,74,🫛,Vijayawada
+74,Organic Beans,v,94,🫘,Kurnool
+75,Organic Sweet Potato,v,81,🍠,Chittoor
+76,Organic Mushroom,v,270,🍄,Nellore
+77,Organic Banana,f,68,🍌,Eluru
+78,Organic Apple,f,216,🍎,Guntur
+79,Organic Mango,f,162,🥭,Vijayawada
+80,Organic Orange,f,122,🍊,Kurnool
+81,Organic Grapes,f,135,🍇,Chittoor
+82,Organic Watermelon,f,34,🍉,Nellore
+83,Organic Pineapple,f,81,🍍,Eluru
+84,Organic Strawberry,f,405,🍓,Guntur
+85,Organic Pear,f,189,🍐,Vijayawada
+86,Organic Peach,f,270,🍑,Kurnool
+87,Organic Cherry,f,540,🍒,Chittoor
+88,Organic Kiwi,f,338,🥝,Nellore
+89,Organic Coconut,f,61,🥥,Eluru
+90,Organic Lemon,f,108,🍋,Guntur
+91,Organic Muskmelon,f,54,🍈,Vijayawada
+92,Organic Guava,f,94,🍐,Kurnool
+93,Organic Papaya,f,61,🥭,Chittoor
+94,Organic Pomegranate,f,243,🍎,Nellore
+95,Organic Spinach,l,54,🥬,Eluru
+96,Organic Coriander,l,81,🌿,Guntur
+97,Organic Mint,l,68,🌿,Vijayawada
+98,Organic Curry Leaves,l,108,🍃,Kurnool
+99,Organic Amaranth,l,40,🥬,Chittoor
+100,Organic Fenugreek,l,61,🌿,Nellore
+101,Organic Gongura,l,47,🍃,Eluru
+102,Organic Lettuce,l,162,🥬,Guntur
+103,Organic Turmeric,h,122,🫚,Vijayawada
+104,Organic Basil,h,202,🌿,Kurnool
+105,Organic Lemongrass,h,135,🌾,Chittoor
+106,Organic Green Gram Sprouts,h,108,🌱,Nellore
+107,Organic Spring Onion,h,81,🧅,Eluru
+108,Organic Parsley,h,216,🌿,Guntur
+109,Farm Fresh Tomato,v,44,🍅,Vijayawada
+110,Farm Fresh Potato,v,33,🥔,Kurnool
+111,Farm Fresh Onion,v,38,🧅,Chittoor
+112,Farm Fresh Carrot,v,55,🥕,Nellore
+113,Farm Fresh Brinjal,v,50,🍆,Eluru
+114,Farm Fresh Cucumber,v,38,🥒,Guntur
+115,Farm Fresh Capsicum,v,88,🫑,Vijayawada
+116,Farm Fresh Chilli,v,77,🌶,Kurnool
+117,Farm Fresh Corn,v,33,🌽,Chittoor
+118,Farm Fresh Broccoli,v,132,🥦,Nellore
+119,Farm Fresh Garlic,v,198,🧄,Eluru
+120,Farm Fresh Pumpkin,v,33,🎃,Guntur
+121,Farm Fresh Peas,v,99,🫛,Vijayawada
+122,Farm Fresh Ginger,v,121,🫚,Kurnool
+123,Farm Fresh Cabbage,v,33,🥬,Chittoor
+124,Farm Fresh Cauliflower,v,50,🥦,Nellore
+125,Farm Fresh Beetroot,v,55,🫜,Eluru
+126,Farm Fresh Radish,v,38,🥕,Guntur
+127,Farm Fresh Okra,v,61,🫛,Vijayawada
+128,Farm Fresh Beans,v,77,🫘,Kurnool
+129,Farm Fresh Sweet Potato,v,66,🍠,Chittoor
+130,Farm Fresh Mushroom,v,220,🍄,Nellore
+131,Farm Fresh Banana,f,55,🍌,Eluru
+132,Farm Fresh Apple,f,176,🍎,Guntur
+133,Farm Fresh Mango,f,132,🥭,Vijayawada
+134,Farm Fresh Orange,f,99,🍊,Kurnool
+135,Farm Fresh Grapes,f,110,🍇,Chittoor
+136,Farm Fresh Watermelon,f,28,🍉,Nellore
+137,Farm Fresh Pineapple,f,66,🍍,Eluru
+138,Farm Fresh Strawberry,f,330,🍓,Guntur
+139,Farm Fresh Pear,f,154,🍐,Vijayawada
+140,Farm Fresh Peach,f,220,🍑,Kurnool
+141,Farm Fresh Cherry,f,440,🍒,Chittoor
+142,Farm Fresh Kiwi,f,275,🥝,Nellore
+143,Farm Fresh Coconut,f,50,🥥,Eluru
+144,Farm Fresh Lemon,f,88,🍋,Guntur
+145,Farm Fresh Muskmelon,f,44,🍈,Vijayawada
+146,Farm Fresh Guava,f,77,🍐,Kurnool
+147,Farm Fresh Papaya,f,50,🥭,Chittoor
+148,Farm Fresh Pomegranate,f,198,🍎,Nellore
+149,Farm Fresh Spinach,l,44,🥬,Eluru
+150,Farm Fresh Coriander,l,66,🌿,Guntur
+151,Farm Fresh Mint,l,55,🌿,Vijayawada
+152,Farm Fresh Curry Leaves,l,88,🍃,Kurnool
+153,Farm Fresh Amaranth,l,33,🥬,Chittoor
+154,Farm Fresh Fenugreek,l,50,🌿,Nellore
+155,Farm Fresh Gongura,l,38,🍃,Eluru
+156,Farm Fresh Lettuce,l,132,🥬,Guntur
+157,Farm Fresh Turmeric,h,99,🫚,Vijayawada
+158,Farm Fresh Basil,h,165,🌿,Kurnool
+159,Farm Fresh Lemongrass,h,110,🌾,Chittoor
+160,Farm Fresh Green Gram Sprouts,h,88,🌱,Nellore
+161,Farm Fresh Spring Onion,h,66,🧅,Eluru
+162,Farm Fresh Parsley,h,176,🌿,Guntur
+163,Premium Tomato,v,60,🍅,Vijayawada
+164,Premium Potato,v,45,🥔,Kurnool
+165,Premium Onion,v,52,🧅,Chittoor
+166,Premium Carrot,v,75,🥕,Nellore
+167,Premium Brinjal,v,68,🍆,Eluru
+168,Premium Cucumber,v,52,🥒,Guntur
+169,Premium Capsicum,v,120,🫑,Vijayawada
+170,Premium Chilli,v,105,🌶,Kurnool
+171,Premium Corn,v,45,🌽,Chittoor
+172,Premium Broccoli,v,180,🥦,Nellore
+173,Premium Garlic,v,270,🧄,Eluru
+174,Premium Pumpkin,v,45,🎃,Guntur
+175,Premium Peas,v,135,🫛,Vijayawada
+176,Premium Ginger,v,165,🫚,Kurnool
+177,Premium Cabbage,v,45,🥬,Chittoor
+178,Premium Cauliflower,v,68,🥦,Nellore
+179,Premium Beetroot,v,75,🫜,Eluru
+180,Premium Radish,v,52,🥕,Guntur
+181,Premium Okra,v,82,🫛,Vijayawada
+182,Premium Beans,v,105,🫘,Kurnool
+183,Premium Sweet Potato,v,90,🍠,Chittoor
+184,Premium Mushroom,v,300,🍄,Nellore
+185,Premium Banana,f,75,🍌,Eluru
+186,Premium Apple,f,240,🍎,Guntur
+187,Premium Mango,f,180,🥭,Vijayawada
+188,Premium Orange,f,135,🍊,Kurnool
+189,Premium Grapes,f,150,🍇,Chittoor
+190,Premium Watermelon,f,38,🍉,Nellore
+191,Premium Pineapple,f,90,🍍,Eluru
+192,Premium Strawberry,f,450,🍓,Guntur
+193,Premium Pear,f,210,🍐,Vijayawada
+194,Premium Peach,f,300,🍑,Kurnool
+195,Premium Cherry,f,600,🍒,Chittoor
+196,Premium Kiwi,f,375,🥝,Nellore
+197,Premium Coconut,f,68,🥥,Eluru
+198,Premium Lemon,f,120,🍋,Guntur
+199,Premium Muskmelon,f,60,🍈,Vijayawada
+200,Premium Guava,f,105,🍐,Kurnool
+201,Premium Papaya,f,68,🥭,Chittoor
+202,Premium Pomegranate,f,270,🍎,Nellore
+203,Premium Spinach,l,60,🥬,Eluru
+204,Premium Coriander,l,90,🌿,Guntur
+205,Premium Mint,l,75,🌿,Vijayawada
+206,Premium Curry Leaves,l,120,🍃,Kurnool
+207,Premium Amaranth,l,45,🥬,Chittoor
+208,Premium Fenugreek,l,68,🌿,Nellore
+209,Premium Gongura,l,52,🍃,Eluru
+210,Premium Lettuce,l,180,🥬,Guntur
+211,Premium Turmeric,h,135,🫚,Vijayawada
+212,Premium Basil,h,225,🌿,Kurnool
+213,Premium Lemongrass,h,150,🌾,Chittoor
+214,Premium Green Gram Sprouts,h,120,🌱,Nellore
+215,Premium Spring Onion,h,90,🧅,Eluru
+216,Premium Parsley,h,240,🌿,Guntur
+217,Hill Grown Tomato,v,48,🍅,Vijayawada
+218,Hill Grown Potato,v,36,🥔,Kurnool
+219,Hill Grown Onion,v,42,🧅,Chittoor
+220,Hill Grown Carrot,v,60,🥕,Nellore
+221,Hill Grown Brinjal,v,54,🍆,Eluru
+222,Hill Grown Cucumber,v,42,🥒,Guntur
+223,Hill Grown Capsicum,v,96,🫑,Vijayawada
+224,Hill Grown Chilli,v,84,🌶,Kurnool
+225,Hill Grown Corn,v,36,🌽,Chittoor
+226,Hill Grown Broccoli,v,144,🥦,Nellore
+227,Hill Grown Garlic,v,216,🧄,Eluru
+228,Hill Grown Pumpkin,v,36,🎃,Guntur
+229,Hill Grown Peas,v,108,🫛,Vijayawada
+230,Hill Grown Ginger,v,132,🫚,Kurnool
+231,Hill Grown Cabbage,v,36,🥬,Chittoor
+232,Hill Grown Cauliflower,v,54,🥦,Nellore
+233,Hill Grown Beetroot,v,60,🫜,Eluru
+234,Hill Grown Radish,v,42,🥕,Guntur
+235,Hill Grown Okra,v,66,🫛,Vijayawada
+236,Hill Grown Beans,v,84,🫘,Kurnool
+237,Hill Grown Sweet Potato,v,72,🍠,Chittoor
+238,Hill Grown Mushroom,v,240,🍄,Nellore
+239,Hill Grown Banana,f,60,🍌,Eluru
+240,Hill Grown Apple,f,192,🍎,Guntur
+241,Hill Grown Mango,f,144,🥭,Vijayawada
+242,Hill Grown Orange,f,108,🍊,Kurnool
+243,Hill Grown Grapes,f,120,🍇,Chittoor
+244,Hill Grown Watermelon,f,30,🍉,Nellore
+245,Hill Grown Pineapple,f,72,🍍,Eluru
+246,Hill Grown Strawberry,f,360,🍓,Guntur
+247,Hill Grown Pear,f,168,🍐,Vijayawada
+248,Hill Grown Peach,f,240,🍑,Kurnool
+249,Hill Grown Cherry,f,480,🍒,Chittoor
+250,Hill Grown Kiwi,f,300,🥝,Nellore
+251,Hill Grown Coconut,f,54,🥥,Eluru
+252,Hill Grown Lemon,f,96,🍋,Guntur
+253,Hill Grown Muskmelon,f,48,🍈,Vijayawada
+254,Hill Grown Guava,f,84,🍐,Kurnool
+255,Hill Grown Papaya,f,54,🥭,Chittoor
+256,Hill Grown Pomegranate,f,216,🍎,Nellore
+257,Hill Grown Spinach,l,48,🥬,Eluru
+258,Hill Grown Coriander,l,72,🌿,Guntur
+259,Hill Grown Mint,l,60,🌿,Vijayawada
+260,Hill Grown Curry Leaves,l,96,🍃,Kurnool
+261,Hill Grown Amaranth,l,36,🥬,Chittoor
+262,Hill Grown Fenugreek,l,54,🌿,Nellore
+263,Hill Grown Gongura,l,42,🍃,Eluru
+264,Hill Grown Lettuce,l,144,🥬,Guntur
+265,Hill Grown Turmeric,h,108,🫚,Vijayawada
+266,Hill Grown Basil,h,180,🌿,Kurnool
+267,Hill Grown Lemongrass,h,120,🌾,Chittoor
+268,Hill Grown Green Gram Sprouts,h,96,🌱,Nellore
+269,Hill Grown Spring Onion,h,72,🧅,Eluru
+270,Hill Grown Parsley,h,192,🌿,Guntur
+271,Value Tomato,v,34,🍅,Vijayawada
+272,Value Potato,v,26,🥔,Kurnool
+273,Value Onion,v,30,🧅,Chittoor
+274,Value Carrot,v,42,🥕,Nellore
+275,Value Brinjal,v,38,🍆,Eluru
+276,Value Cucumber,v,30,🥒,Guntur
+277,Value Capsicum,v,68,🫑,Vijayawada
+278,Value Chilli,v,60,🌶,Kurnool
+279,Value Corn,v,26,🌽,Chittoor
+280,Value Broccoli,v,102,🥦,Nellore
+281,Value Garlic,v,153,🧄,Eluru
+282,Value Pumpkin,v,26,🎃,Guntur
+283,Value Peas,v,76,🫛,Vijayawada
+284,Value Ginger,v,94,🫚,Kurnool
+285,Value Cabbage,v,26,🥬,Chittoor
+286,Value Cauliflower,v,38,🥦,Nellore
+287,Value Beetroot,v,42,🫜,Eluru
+288,Value Radish,v,30,🥕,Guntur
+289,Value Okra,v,47,🫛,Vijayawada
+290,Value Beans,v,60,🫘,Kurnool
+291,Value Sweet Potato,v,51,🍠,Chittoor
+292,Value Mushroom,v,170,🍄,Nellore
+293,Value Banana,f,42,🍌,Eluru
+294,Value Apple,f,136,🍎,Guntur
+295,Value Mango,f,102,🥭,Vijayawada
+296,Value Orange,f,76,🍊,Kurnool
+297,Value Grapes,f,85,🍇,Chittoor
+298,Value Watermelon,f,21,🍉,Nellore
+299,Value Pineapple,f,51,🍍,Eluru
+300,Value Strawberry,f,255,🍓,Guntur
+301,Value Pear,f,119,🍐,Vijayawada
+302,Value Peach,f,170,🍑,Kurnool
+303,Value Cherry,f,340,🍒,Chittoor
+304,Value Kiwi,f,212,🥝,Nellore
+305,Value Coconut,f,38,🥥,Eluru
+306,Value Lemon,f,68,🍋,Guntur
+307,Value Muskmelon,f,34,🍈,Vijayawada
+308,Value Guava,f,60,🍐,Kurnool
+309,Value Papaya,f,38,🥭,Chittoor
+310,Value Pomegranate,f,153,🍎,Nellore
+311,Value Spinach,l,34,🥬,Eluru
+312,Value Coriander,l,51,🌿,Guntur
+313,Value Mint,l,42,🌿,Vijayawada
+314,Value Curry Leaves,l,68,🍃,Kurnool
+315,Value Amaranth,l,26,🥬,Chittoor
+316,Value Fenugreek,l,38,🌿,Nellore
+317,Value Gongura,l,30,🍃,Eluru
+318,Value Lettuce,l,102,🥬,Guntur
+319,Value Turmeric,h,76,🫚,Vijayawada
+320,Value Basil,h,128,🌿,Kurnool
+321,Value Lemongrass,h,85,🌾,Chittoor
+322,Value Green Gram Sprouts,h,68,🌱,Nellore
+323,Value Spring Onion,h,51,🧅,Eluru
+324,Value Parsley,h,136,🌿,Guntur

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Shop | FreshBasket</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="shop">
+    <header></header>
+    <main>
+      <h1>Shop</h1>
+      <div class="filters">
+        <input id="search" aria-label="Search" placeholder="Search produce or town" /><select
+          id="category"
+          aria-label="Category"
+        >
+          <option value="">All aisles</option>
+          <option value="v">Vegetables</option>
+          <option value="f">Fruits</option>
+          <option value="l">Leafy greens</option>
+          <option value="h">Herbs and more</option>
+        </select>
+      </div>
+      <div class="grid" id="list"></div>
+      <button id="more">Show more</button>
+    </main>
+    <div id="toast" role="status"></div>
+    <footer><strong>FreshBasket</strong> © 2026</footer>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Home | FreshBasket</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="index">
+    <header></header>
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Good produce, straight from the farm belt.</h1>
+          <p>Pick by the kilo and pay cash on delivery.</p>
+          <a class="btn" href="shop.html">Start shopping</a>
+        </div>
+        <div data-photo="Vegetable"></div>
+      </section>
+      <h2>Browse by aisle</h2>
+      <div class="aisles">
+        <a href="shop.html?cat=v">🥕 Vegetables</a><a href="shop.html?cat=f">🍎 Fruits</a
+        ><a href="shop.html?cat=l">🥬 Leafy greens</a><a href="shop.html?cat=h">🌿 Herbs and more</a>
+      </div>
+      <h2>On the shelf today</h2>
+      <div class="grid" id="list"></div>
+    </main>
+    <div id="toast" role="status"></div>
+    <footer><strong>FreshBasket</strong> © 2026</footer>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

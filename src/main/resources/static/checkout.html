@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Checkout | FreshBasket</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="checkout">
+    <header></header>
+    <main>
+      <h1>Checkout</h1>
+      <div class="split">
+        <form id="order" class="panel">
+          <h2>Delivery details</h2>
+          <label>Full name<input name="name" required autocomplete="name" /></label
+          ><label
+            >Mobile number<input
+              name="phone"
+              required
+              pattern="[0-9]{10}"
+              inputmode="numeric"
+              placeholder="10 digits" /></label
+          ><label>Address<textarea name="address" required maxlength="200" rows="4"></textarea></label
+          ><button>Place order</button>
+        </form>
+        <div id="summary"></div>
+      </div>
+    </main>
+    <div id="toast" role="status"></div>
+    <footer><strong>FreshBasket</strong> © 2026</footer>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
