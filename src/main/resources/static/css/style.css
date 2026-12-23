@@ -819,3 +819,34 @@ main.auth-page {
   border: 1px solid #d5dfc0;
   box-shadow: none;
 }
+
+/* ===== Polish: comfortable side spacing and a consistent page style ===== */
+:root { --gutter: clamp(16px, 4vw, 56px); --shadow: 0 8px 24px #2f3d1a14; }
+header { padding: 12px var(--gutter) 0; }
+header nav { flex-basis: calc(100% + 2 * var(--gutter)); margin-inline: calc(-1 * var(--gutter)); padding: 6px var(--gutter); justify-content: flex-start; gap: 4px 10px; }
+header nav .bell, header nav a[href="cart.html"] ~ a[href="signin.html"] { margin-left: auto; }
+main { padding: 0 var(--gutter) 40px; }
+main > h1, main > h2, main > .note, main > details, .filters, .grid, .aisles, .split { padding-inline: 0; }
+main > h1 { margin: 0 calc(-1 * var(--gutter)) 24px; padding: 34px var(--gutter); background: linear-gradient(110deg, #e6f1d3, #fdeec9); font-size: clamp(1.7rem, 4vw, 2.6rem); }
+main > h2 { margin: 32px 0 14px; }
+.hero, .finder, .banner { margin: 0 calc(-1 * var(--gutter)); padding-inline: var(--gutter); }
+.grid, .aisles, .split { gap: 18px; }
+.filters { padding-block: 0; margin-bottom: 20px; }
+.card, .aisles > *, .line, .order, .summary, .panel, details, table { box-shadow: var(--shadow); }
+.aisles > * { transition: transform 0.2s; }
+.aisles > *:hover { transform: translateY(-3px); }
+details { margin-bottom: 10px; padding: 14px 18px; border: 1px solid var(--line); border-radius: 12px; }
+.table { border-radius: 12px; }
+footer { padding: 28px var(--gutter); text-align: center; }
+
+/* Sign in, sign up and signed out */
+main.auth-page, body[data-page="signedout"] main { display: grid; place-items: center; min-height: calc(100vh - 190px); padding: 40px var(--gutter); background: radial-gradient(circle at 15% 25%, #d9ecb8 0, transparent 35%), radial-gradient(circle at 85% 75%, #ffdcb0 0, transparent 35%), var(--cream); }
+.auth-card, body[data-page="signedout"] main > .panel { width: min(380px, 100%); padding: 32px 30px; text-align: center; background: #fff; border: 1px solid var(--line); border-top: 6px solid var(--leaf); border-radius: 20px; box-shadow: 0 20px 45px #2f3d1a1f; }
+.auth-logo { display: grid; place-items: center; width: 64px; height: 64px; margin: auto; border-radius: 50%; background: #eef5df; font-size: 2rem; }
+body[data-page="signedout"] main > .panel::before { content: "👋"; font-size: 3rem; }
+body[data-page="signedout"] main > .panel h1 { margin: 8px 0; font-size: 1.5rem; }
+body[data-page="signedout"] main > .panel .btn { display: block; margin-top: 18px; background: var(--leaf); }
+
+/* Cart quantity stays on one line on phones */
+.stepper { white-space: nowrap; }
+@media (max-width: 700px) { .line .stepper { grid-column: 2; } }
