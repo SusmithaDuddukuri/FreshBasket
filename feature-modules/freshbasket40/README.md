@@ -6,6 +6,11 @@ These modules provide reusable data helpers and validation examples.
 They are not automatically integrated into the main application.
 
 
+## 14. Add grocery supplier directory
+
+- **Module:** `supplier-directory.js`
+- **Feature key:** `supplier-directory`
+- **Purpose:** Maintain supplier contacts, supplied categories, and supplier details.
 ## 15. Add supplier performance tracking
 
 - **Module:** `supplier-performance-tracker.js`
