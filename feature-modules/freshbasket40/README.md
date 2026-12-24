@@ -6,6 +6,11 @@ These modules provide reusable data helpers and validation examples.
 They are not automatically integrated into the main application.
 
 
+## 3. Add product allergen register
+
+- **Module:** `product-allergen-register.js`
+- **Feature key:** `product-allergen-register`
+- **Purpose:** Record allergen information and dietary warnings for grocery products.
 ## 7. Add product review moderation
 
 - **Module:** `product-review-moderation.js`
