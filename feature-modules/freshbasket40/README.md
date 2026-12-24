@@ -6,6 +6,11 @@ These modules provide reusable data helpers and validation examples.
 They are not automatically integrated into the main application.
 
 
+## 11. Add inventory batch tracking
+
+- **Module:** `inventory-batch-tracking.js`
+- **Feature key:** `inventory-batch-tracking`
+- **Purpose:** Track stock batches using batch identifiers, quantities, and expiry dates.
 ## 10. Add inventory reorder planning
 
 - **Module:** `inventory-reorder-planner.js`
