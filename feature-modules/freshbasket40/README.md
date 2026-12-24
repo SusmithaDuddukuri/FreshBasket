@@ -11,5 +11,10 @@ They are not automatically integrated into the main application.
 - **Module:** `product-nutrition-details.js`
 - **Feature key:** `product-nutrition-details`
 - **Purpose:** Maintain nutritional information, ingredients, and dietary attributes.
+## 1. Add product variant management
+
+- **Module:** `product-variant-manager.js`
+- **Feature key:** `product-variant-manager`
+- **Purpose:** Manage product sizes, weights, pack options, and variant-specific pricing.
 - **Exports:** `createRecord`, `validateRecord`, and `calculatePercentage`.
 
