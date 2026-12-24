@@ -11,6 +11,11 @@ They are not automatically integrated into the main application.
 - **Module:** `product-allergen-register.js`
 - **Feature key:** `product-allergen-register`
 - **Purpose:** Record allergen information and dietary warnings for grocery products.
+## 2. Add product nutrition details
+
+- **Module:** `product-nutrition-details.js`
+- **Feature key:** `product-nutrition-details`
+- **Purpose:** Maintain nutritional information, ingredients, and dietary attributes.
 ## 1. Add product variant management
 
 - **Module:** `product-variant-manager.js`
