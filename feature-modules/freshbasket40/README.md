@@ -6,6 +6,11 @@ These modules provide reusable data helpers and validation examples.
 They are not automatically integrated into the main application.
 
 
+## 8. Add advanced product search filters
+
+- **Module:** `product-search-filters.js`
+- **Feature key:** `product-search-filters`
+- **Purpose:** Filter products using categories, prices, availability, and product attributes.
 ## 4. Add product expiry monitoring
 
 - **Module:** `product-expiry-monitor.js`
