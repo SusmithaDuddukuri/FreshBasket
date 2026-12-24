@@ -11,5 +11,30 @@ They are not automatically integrated into the main application.
 - **Module:** `product-search-filters.js`
 - **Feature key:** `product-search-filters`
 - **Purpose:** Filter products using categories, prices, availability, and product attributes.
+## 4. Add product expiry monitoring
+
+- **Module:** `product-expiry-monitor.js`
+- **Feature key:** `product-expiry-monitor`
+- **Purpose:** Track expiry dates and identify products approaching their expiry.
+## 3. Add product allergen register
+
+- **Module:** `product-allergen-register.js`
+- **Feature key:** `product-allergen-register`
+- **Purpose:** Record allergen information and dietary warnings for grocery products.
+## 7. Add product review moderation
+
+- **Module:** `product-review-moderation.js`
+- **Feature key:** `product-review-moderation`
+- **Purpose:** Track customer reviews, moderation decisions, and review status.
+## 2. Add product nutrition details
+
+- **Module:** `product-nutrition-details.js`
+- **Feature key:** `product-nutrition-details`
+- **Purpose:** Maintain nutritional information, ingredients, and dietary attributes.
+## 1. Add product variant management
+
+- **Module:** `product-variant-manager.js`
+- **Feature key:** `product-variant-manager`
+- **Purpose:** Manage product sizes, weights, pack options, and variant-specific pricing.
 - **Exports:** `createRecord`, `validateRecord`, and `calculatePercentage`.
 
