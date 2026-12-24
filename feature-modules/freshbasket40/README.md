@@ -6,6 +6,11 @@ These modules provide reusable data helpers and validation examples.
 They are not automatically integrated into the main application.
 
 
+## 2. Add product nutrition details
+
+- **Module:** `product-nutrition-details.js`
+- **Feature key:** `product-nutrition-details`
+- **Purpose:** Maintain nutritional information, ingredients, and dietary attributes.
 ## 1. Add product variant management
 
 - **Module:** `product-variant-manager.js`
