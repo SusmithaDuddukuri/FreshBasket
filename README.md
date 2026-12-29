@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add packing material manager
+
+Track packaging material usage, availability, and replenishment requirements.
+
+- Module: `feature-modules/freshbasket30b/packing-material-manager.js`
+- Export: `PackingMaterialManager`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
