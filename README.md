@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add coupon redemption ledger
+
+Track coupon issuance, redemption, usage limits, and remaining eligibility.
+
+- Module: `feature-modules/freshbasket30b/coupon-redemption-ledger.js`
+- Export: `CouponRedemptionLedger`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
