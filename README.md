@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add seasonal produce calendar
+
+Manage seasonal availability schedules for fruits and vegetables.
+
+- Module: `feature-modules/freshbasket30b/seasonal-produce-calendar.js`
+- Export: `SeasonalProduceCalendar`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
