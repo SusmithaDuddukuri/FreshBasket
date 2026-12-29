@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add product price history
+
+Record historical product prices and track changes over time.
+
+- Module: `feature-modules/freshbasket30b/product-price-history.js`
+- Export: `ProductPriceHistory`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
