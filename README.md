@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add unit price comparator
+
+Compare grocery products using normalized unit prices and package quantities.
+
+- Module: `feature-modules/freshbasket30b/unit-price-comparator.js`
+- Export: `UnitPriceComparator`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
