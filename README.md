@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add perishable waste register
+
+Track expired, damaged, and discarded perishable grocery inventory.
+
+- Module: `feature-modules/freshbasket30b/perishable-waste-register.js`
+- Export: `PerishableWasteRegister`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
