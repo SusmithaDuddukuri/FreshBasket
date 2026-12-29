@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add household shopping profiles
+
+Maintain household shopping preferences, member details, and shared grocery requirements.
+
+- Module: `feature-modules/freshbasket30b/household-shopping-profiles.js`
+- Export: `HouseholdShoppingProfiles`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
