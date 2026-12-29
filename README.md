@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add grocery picking queue
+
+Organize order picking tasks by priority and fulfillment status.
+
+- Module: `feature-modules/freshbasket30b/grocery-picking-queue.js`
+- Export: `GroceryPickingQueue`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
