@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add cold storage monitor
+
+Record cold storage observations and monitor temperature compliance entries.
+
+- Module: `feature-modules/freshbasket30b/cold-storage-monitor.js`
+- Export: `ColdStorageMonitor`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
