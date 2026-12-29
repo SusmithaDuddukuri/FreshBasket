@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add customer order feedback
+
+Collect order-level customer feedback and maintain feedback resolution records.
+
+- Module: `feature-modules/freshbasket30b/customer-order-feedback.js`
+- Export: `CustomerOrderFeedback`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
