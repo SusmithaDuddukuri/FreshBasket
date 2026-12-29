@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add checkout validation rules
+
+Validate cart contents, minimum order requirements, and checkout conditions.
+
+- Module: `feature-modules/freshbasket30b/checkout-validation-rules.js`
+- Export: `CheckoutValidationRules`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
