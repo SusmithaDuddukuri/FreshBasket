@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add delivery instruction manager
+
+Maintain customer delivery instructions and special handling requirements.
+
+- Module: `feature-modules/freshbasket30b/delivery-instruction-manager.js`
+- Export: `DeliveryInstructionManager`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
