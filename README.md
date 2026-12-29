@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add freshness quality inspector
+
+Track product freshness inspections, quality observations, and inspection outcomes.
+
+- Module: `feature-modules/freshbasket30b/freshness-quality-inspector.js`
+- Export: `FreshnessQualityInspector`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
