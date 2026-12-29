@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add recurring shopping planner
+
+Manage recurring grocery lists and planned shopping intervals.
+
+- Module: `feature-modules/freshbasket30b/recurring-shopping-planner.js`
+- Export: `RecurringShoppingPlanner`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
