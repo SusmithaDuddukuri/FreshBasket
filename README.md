@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add price drop alert manager
+
+Manage customer price alerts and record products meeting configured price thresholds.
+
+- Module: `feature-modules/freshbasket30b/price-drop-alert-manager.js`
+- Export: `PriceDropAlertManager`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
