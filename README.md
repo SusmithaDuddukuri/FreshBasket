@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add product origin tracker
+
+Record product origin, sourcing location, and supplier provenance information.
+
+- Module: `feature-modules/freshbasket30b/product-origin-tracker.js`
+- Export: `ProductOriginTracker`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
