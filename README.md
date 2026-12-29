@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add shopping list organizer
+
+Create and organize customer shopping lists with categories and completion tracking.
+
+- Module: `feature-modules/freshbasket30b/shopping-list-organizer.js`
+- Export: `ShoppingListOrganizer`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
