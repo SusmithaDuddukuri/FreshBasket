@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add order fulfillment checklist
+
+Track picking, packing, verification, and dispatch preparation tasks.
+
+- Module: `feature-modules/freshbasket30b/order-fulfillment-checklist.js`
+- Export: `OrderFulfillmentChecklist`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
