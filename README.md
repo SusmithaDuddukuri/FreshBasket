@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add discount stacking rules
+
+Define promotion compatibility rules and validate combinations of discounts.
+
+- Module: `feature-modules/freshbasket30b/discount-stacking-rules.js`
+- Export: `DiscountStackingRules`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
