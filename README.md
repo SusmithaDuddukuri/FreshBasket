@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add driver shift scheduler
+
+Manage delivery driver shifts, availability, and assigned working periods.
+
+- Module: `feature-modules/freshbasket30b/driver-shift-scheduler.js`
+- Export: `DriverShiftScheduler`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
