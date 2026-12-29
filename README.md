@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add produce grade classifier
+
+Organize produce quality grades and maintain classification records.
+
+- Module: `feature-modules/freshbasket30b/produce-grade-classifier.js`
+- Export: `ProduceGradeClassifier`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
