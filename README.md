@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add grocery demand insights
+
+Summarize product demand, order quantities, and historical sales trends.
+
+- Module: `feature-modules/freshbasket30b/grocery-demand-insights.js`
+- Export: `GroceryDemandInsights`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
