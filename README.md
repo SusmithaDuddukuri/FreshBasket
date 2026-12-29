@@ -35,3 +35,11 @@ No payment gateway, password reset or Spring Security (including CSRF tokens).
 
 ## Photo credits
 Product photos load from Wikipedia and Wikimedia Commons under each file's own licence.
+
+### Add inventory reconciliation
+
+Compare recorded inventory with physical stock counts and document discrepancies.
+
+- Module: `feature-modules/freshbasket30b/inventory-reconciliation.js`
+- Export: `InventoryReconciliation`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
